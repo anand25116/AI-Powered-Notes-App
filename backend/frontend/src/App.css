@@ -1,0 +1,92 @@
+button {
+  background-color: #d9c7b3; /* soft cream */
+  color: #5a3e36; /* warm brown text */
+  border: none;
+  padding: 12px 0;
+  width: 100%;          /* full width of container */
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+button:hover {
+  background-color: #f5e6d3; /* lighter cream on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* Notes cards - Solid pastel earthy colors */
+.note {
+  border: none;
+  padding: 20px;
+  margin: 14px 0;
+  border-radius: 18px;
+  background-color: #f5e6d3; /* soft cream */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.note:nth-child(2n) {
+  background-color: #ffffff; /* sandy beige */
+}
+.note:nth-child(3n) {
+  background-color: #ffffff; /* soft brownish cream */
+}
+.note:nth-child(4n) {
+  background-color: #ffffff; /* muted pastel beige */
+}
+
+.note:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* Note text & metadata */
+.note h3 {
+  margin: 0 0 8px 0;
+  color: #5a3e36; /* warm brown */
+  font-size: 1.2rem;
+}
+
+.note small {
+  color: #7d6c5f; /* muted brown for timestamps */
+  font-size: 0.8rem;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border-radius: 12px;
+  border: 1px solid #c4b29b; /* soft brown border */
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background-color: #fef7ee; /* cream background */
+  color: #5a3e36; /* warm brown text */
+}
+
+input:focus, textarea:focus {
+  border-color: #eee1d4; /* warm brown highlight */
+  box-shadow: 0 0 8px rgba(166, 124, 82, 0.3);
+  outline: none;
+  background-color: #fff8f0;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.note-buttons {
+  display: flex;
+  gap: 10px; /* space between buttons */
+  margin-top: 5px;
+}
